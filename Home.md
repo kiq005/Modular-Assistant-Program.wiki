@@ -5,7 +5,7 @@ Pages:
     * Modifying
     * Programming
 * Standard Modules
-    * Darla
+    * [Darla](https://github.com/kiq005/Modular-Assistant-Program/wiki/Darla)
     * Calculator
     * Reminder
     * Chatter
