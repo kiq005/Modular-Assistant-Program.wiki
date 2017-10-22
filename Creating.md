@@ -15,9 +15,9 @@ Is really simple to create a new module. You can choose either C++ or Python to 
     * The simplicity of the modules and components interactions guarantee that they stay working independently of the advances on MAP or any other module or component.
 * Let the user customize
     * If the interaction to customize the module or component is simple, let the user do it!
-* If you can avoid using internet, avoid.
+* If you can avoid using Internet, avoid.
     * Again, Prioritize performance.
-    * Internet connections may be slow, and can compromise other modules, then, if you use internet on your module or interface, see [how to not interrupt other modules](https://github.com/kiq005/Modular-Assistant-Program/wiki/_new#how-to-not-interrupt-other-modules).
+    * Internet connections may be slow, and can compromise other modules, then, if you use Internet on your module or interface, see [how to not interrupt other modules](https://github.com/kiq005/Modular-Assistant-Program/wiki/Creating#how-to-not-interrupt-other-modules).
 * Avoid using a lot of memory
     * MAP stay in a loop with a lot of programs, be careful with the memory.
     * You can use files whenever you need
