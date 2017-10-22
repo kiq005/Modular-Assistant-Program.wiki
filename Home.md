@@ -3,7 +3,7 @@ Pages:
 * Introduction
     * Using
     * Simple configurations
-* Creating Modules and Components
+* [Creating Modules and Components](https://github.com/kiq005/Modular-Assistant-Program/wiki/Creating)
     * C++
     * Python
     * Other Languages
