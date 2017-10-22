@@ -1,4 +1,0 @@
-Creating
-- C++
-- Python
-- Other
