@@ -1,0 +1,3 @@
+Be sure to check the [Creating](https://github.com/kiq005/Modular-Assistant-Program/wiki/Creating) page first.
+
+Is recommended using **C++** to create modules. To do so, you just have to create a `.h` file in the `src/MBS` folder, with a class that extends from `Module`, and override the function `void loop()` or `std::string input(std::string inp)`. In this way, you have full control over the module you are creating, and can make it as much complex as you wish. After created, you need to **include** the module in `map.h`.
