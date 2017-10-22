@@ -1,7 +1,7 @@
 #Creating Modules and Components
 First, before creating any new Module or Component, check if it is really new, that is, if there is no standard module that does exactly the same thing as the "new" module or component. If there is, please, consider modding a existent module, than creating a new one.
 
-Is really simple to create a new module. You can choose either C++ or Python to do so. Be aware that the interface to access modules is really simple, to keep all modules working, uncommitted from any other module or component. Here is simple rules to help you creating a great module or interface:
+Is really simple to create a new module. You can choose either [C++](https://github.com/kiq005/Modular-Assistant-Program/wiki/Cpp) or [Python](https://github.com/kiq005/Modular-Assistant-Program/wiki/Python) to do so. Be aware that the interface to access modules is really simple, to keep all modules working, uncommitted from any other module or component. Here is simple rules to help you creating a great module or interface:
 
 * No module should be dependent on another module or component, and vice-versa.
     * If your module depends on another module, it may be a extension than a new module.
