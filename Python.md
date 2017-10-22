@@ -1,0 +1,3 @@
+Be sure to check [Creating](https://github.com/kiq005/Modular-Assistant-Program/wiki/Creating) page first.
+
+To create modules using **Python**, you just have to create a `.py` file in the `src/Python` folder. Then, open the file `src/MBS/m_python_test.h` and add a `PythonLoopModule(Name, File, Function)` or `PythonInputModule(Name, File, Function)`, with the `Name` of the module, the `File` from `src/Python`, and the `Function` to call. Remember that a **PythonLoopModule** function receive no arguments, and a **PythonInputModule** receive one `(char*)`(or Python String) argument and **must return a String**(at least `""` if the module won't output with the given input).
