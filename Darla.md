@@ -4,8 +4,7 @@ Darla is a assistant (now it is a module) that answer given inputs based on a da
 The available commands to guide Darla's Learning are:
 
 * `::exit` - Exit command
-    * It is not working right now. Next Darla's update may fix it.
-    * Set all the modules as inactive, and exit the MAP.
+    * Send the `$EXIT$` command to MAP, that will call `destroy()` on all modules, and exit the program.
 * `::log` - Display conversation log
 * `::@xxx` - Indicate to append a xxx answer to the last input line.
 * `::>xxx` - Indicate that the answer to the last line is the same as the xxx input.
