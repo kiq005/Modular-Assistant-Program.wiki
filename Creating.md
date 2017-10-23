@@ -26,3 +26,32 @@ Is really simple to create a new module. You can choose either [C++](https://git
 * Downgrade priority
 * Threads
 * Use files
+
+## Coding
+When creating a module, there is some methods that you may be aware:
+```C
+/* Input function, return a output for a given input.
+ * Shall be overridden by input modules.
+ */
+virtual std::string input(std::string inp){
+	(void)inp;
+	return "";
+}
+```
+```C
+/* Loop function. Shall be overridden by loop modules.*/
+virtual void loop(){return;}
+```
+```C
+/* Send a message to the output component */
+inline void output(std::string msg){
+	outputComponent->output(msg);
+}
+```
+```C
+/* Define the module as inactive, and let the Manager destroy it in
+ * the next loop cycle. It can be overriden if the module have to finalize
+ * anything.
+ */
+inline void destroy() {active=false;};
+```
