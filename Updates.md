@@ -1,0 +1,3 @@
+# Updates
+### 17-10-23
+ - Now, the Manager (`MBS.h`) can read commands from the modules. The `$EXIT$` command has been added to the Manager, it allows to exit the program, sending a destroy command for all modules before exit. You can override the `void destroy()` function of the modules directly with C++; with [Python](https://github.com/kiq005/Modular-Assistant-Program/wiki/Python) you just need to use `PythonDestroy(PythonInput, "p_pytest", "test_destroy");` to call a destroy function. To pass a command to the Manager, the module just have to return the command. The Darla module return the command `$EXIT$` when it receive `::exit` from the user.
