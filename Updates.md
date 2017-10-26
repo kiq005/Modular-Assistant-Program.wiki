@@ -1,3 +1,9 @@
 # Updates
+### 17-10-26
+- The major modification was in `m_python_test.h`, that now holds the `PythonModule` class, that makes Python modules work. This result on the exclusion of the unnecessary definitions of **PythonLoopModule**, **PythonInputModule** and **PythonDestroy** in `global.h`.
+
+- Some minor modifications were made in `m_reminder.h`, and now it wont send a meaningless output, that works only with `c_notification`, and was against the Module Creation Policy. Now it send a output in the format: "(prio)Title:Msg"; that can be easily understand, no matter what's the output interface (the old reminder send a output in the format "@@prio|title|text", that doesn't make sense outside the notification interface).
+
+- There is also changes in `c_notification`, that now can get a generic message and create a notification from it. The various declarations of `notify` to each combination of arguments was replaced by a declaration with default arguments.
 ### 17-10-23
  - Now, the Manager (`MBS.h`) can read commands from the modules. The `$EXIT$` command has been added to the Manager, it allows to exit the program, sending a destroy command for all modules before exit. You can override the `void destroy()` function of the modules directly with C++; with [Python](https://github.com/kiq005/Modular-Assistant-Program/wiki/Python) you just need to use `PythonDestroy(PythonInput, "p_pytest", "test_destroy");` to call a destroy function. To pass a command to the Manager, the module just have to return the command. The Darla module return the command `$EXIT$` when it receive `::exit` from the user.
