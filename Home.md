@@ -11,6 +11,6 @@ Pages:
     * [Darla](https://github.com/kiq005/Modular-Assistant-Program/wiki/Darla)
     * Calculator
     * Reminder
-    * Chatter
+    * [Chatter](https://github.com/kiq005/Modular-Assistant-Program/wiki/Chatter-Module)
 * Standard Components
     * Notification
